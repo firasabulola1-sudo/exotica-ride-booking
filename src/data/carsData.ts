@@ -84,7 +84,7 @@ export const carsData: Car[] = [
     name: "Mercedes S500",
     description: "2025 Model",
     class: "Elite",
-    passengers: 4,
+    passengers: 5,
     luggage: 4,
     price: 4600,
     imageUrl: mercedesS500,
