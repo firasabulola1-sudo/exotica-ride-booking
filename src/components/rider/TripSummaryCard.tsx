@@ -1,6 +1,10 @@
 import { useBooking } from "@/contexts/BookingContext";
 import { MapPin, Calendar, Clock } from "lucide-react";
 
+const formatPrice = (price: number) => {
+  return `SAR ${price.toLocaleString()}`;
+};
+
 export default function TripSummaryCard() {
   const { booking } = useBooking();
 
@@ -41,7 +45,7 @@ export default function TripSummaryCard() {
           <img
             src={booking.selectedCar.imageUrl}
             alt={booking.selectedCar.name}
-            className="w-20 h-16 object-cover rounded-lg"
+            className="w-20 h-16 object-contain rounded-lg"
           />
           <div>
             <p className="font-bold">{booking.selectedCar.name}</p>
@@ -51,7 +55,7 @@ export default function TripSummaryCard() {
 
         <div className="flex items-center justify-between pt-4 border-t border-border">
           <span className="text-muted-foreground">Total Price</span>
-          <span className="text-2xl font-bold text-luxury-purple">${booking.selectedCar.price}</span>
+          <span className="text-2xl font-bold text-luxury-purple">{formatPrice(booking.selectedCar.price)}</span>
         </div>
       </div>
     </div>
