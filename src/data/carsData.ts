@@ -12,7 +12,7 @@ export const carsData: Car[] = [
   {
     id: "lexus-es350",
     name: "Lexus ES350",
-    description: "2025 Model – Gold Class",
+    description: "2025 Model",
     class: "Gold",
     passengers: 4,
     luggage: 4,
@@ -22,7 +22,7 @@ export const carsData: Car[] = [
   {
     id: "mercedes-c200",
     name: "Mercedes C200",
-    description: "2025 Model – Gold Class",
+    description: "2025 Model",
     class: "Gold",
     passengers: 4,
     luggage: 3,
@@ -32,7 +32,7 @@ export const carsData: Car[] = [
   {
     id: "genesis-g80",
     name: "Genesis G80",
-    description: "2025 Model – Majestic Class",
+    description: "2025 Model",
     class: "Majestic",
     passengers: 4,
     luggage: 4,
@@ -42,7 +42,7 @@ export const carsData: Car[] = [
   {
     id: "bmw-5-series",
     name: "BMW 5-Series",
-    description: "2025 Model – Majestic Class",
+    description: "2025 Model",
     class: "Majestic",
     passengers: 4,
     luggage: 4,
@@ -52,7 +52,7 @@ export const carsData: Car[] = [
   {
     id: "mercedes-e200",
     name: "Mercedes E200",
-    description: "2025 Model – Majestic Class",
+    description: "2025 Model",
     class: "Majestic",
     passengers: 4,
     luggage: 4,
@@ -62,7 +62,7 @@ export const carsData: Car[] = [
   {
     id: "range-rover-vogue",
     name: "Range Rover Vogue",
-    description: "2025 Model – Elite Class",
+    description: "2025 Model",
     class: "Elite",
     passengers: 4,
     luggage: 4,
@@ -72,7 +72,7 @@ export const carsData: Car[] = [
   {
     id: "nissan-patrol",
     name: "Nissan Patrol",
-    description: "2025 Model – Elite Class",
+    description: "2025 Model",
     class: "Elite",
     passengers: 7,
     luggage: 5,
@@ -82,7 +82,7 @@ export const carsData: Car[] = [
   {
     id: "mercedes-s500",
     name: "Mercedes S500",
-    description: "2025 Model – Elite Class",
+    description: "2025 Model",
     class: "Elite",
     passengers: 4,
     luggage: 4,
