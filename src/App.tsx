@@ -7,6 +7,7 @@ import { BookingProvider } from "./contexts/BookingContext";
 import Index from "./pages/Index";
 import CarSelection from "./pages/CarSelection";
 import RiderInfo from "./pages/RiderInfo";
+import Payment from "./pages/Payment";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -22,6 +23,7 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/cars" element={<CarSelection />} />
             <Route path="/rider-info" element={<RiderInfo />} />
+            <Route path="/payment" element={<Payment />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>
