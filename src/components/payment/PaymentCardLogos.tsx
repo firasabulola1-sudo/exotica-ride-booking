@@ -1,4 +1,5 @@
 import visaLogo from "@/assets/payment/visa-logo.png";
+import madaLogo from "@/assets/payment/mada-logo.png";
 
 export default function PaymentCardLogos() {
   return (
@@ -23,17 +24,8 @@ export default function PaymentCardLogos() {
       </div>
 
       {/* Mada Logo */}
-      <div className="h-6 w-auto flex items-center bg-white/10 rounded px-2 py-1">
-        <svg 
-          className="h-4" 
-          viewBox="0 0 80 30" 
-          fill="none" 
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <text x="2" y="20" fontFamily="Arial, sans-serif" fontSize="16" fontWeight="bold" fill="#FFFFFF">mada</text>
-          <circle cx="70" cy="15" r="7" fill="none" stroke="#4CAF50" strokeWidth="2"/>
-          <path d="M67 15.5l2 2 4-5" stroke="#4CAF50" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-        </svg>
+      <div className="h-6 w-auto flex items-center">
+        <img src={madaLogo} alt="Mada" className="h-5 w-auto opacity-85 brightness-110" />
       </div>
     </div>
   );
