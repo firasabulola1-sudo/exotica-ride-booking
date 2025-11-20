@@ -13,6 +13,9 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['Outfit', 'system-ui', 'sans-serif'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -56,6 +59,12 @@ export default {
           "accent-foreground": "hsl(var(--sidebar-accent-foreground))",
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
+        },
+        luxury: {
+          purple: "hsl(var(--luxury-purple))",
+          "purple-dark": "hsl(var(--luxury-purple-dark))",
+          card: "hsl(var(--luxury-card))",
+          input: "hsl(var(--luxury-input))",
         },
       },
       borderRadius: {
