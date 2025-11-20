@@ -2,7 +2,12 @@ import { useNavigate } from "react-router-dom";
 import { useBooking } from "@/contexts/BookingContext";
 import { Car } from "@/contexts/BookingContext";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import { Users, Luggage } from "lucide-react";
+
+const formatPrice = (price: number) => {
+  return `SAR ${price.toLocaleString()}`;
+};
 
 interface CarCardProps {
   car: Car;
@@ -20,11 +25,16 @@ export default function CarCard({ car }: CarCardProps) {
   return (
     <div className="bg-luxury-card border border-border rounded-xl p-6 hover:border-luxury-purple transition-colors">
       <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
-        <div className="md:col-span-3">
+        <div className="md:col-span-3 relative">
+          <Badge 
+            className="absolute top-0 left-0 z-10 bg-luxury-purple text-white border-0 uppercase text-xs font-semibold"
+          >
+            {car.class} Class
+          </Badge>
           <img
             src={car.imageUrl}
             alt={car.name}
-            className="w-full h-40 object-cover rounded-lg"
+            className="w-full h-40 object-contain rounded-lg"
           />
         </div>
 
@@ -46,14 +56,7 @@ export default function CarCard({ car }: CarCardProps) {
 
         <div className="md:col-span-3 text-center md:text-right">
           <div className="mb-4">
-            <div className="flex items-center justify-center md:justify-end gap-2 mb-2">
-              <span className="text-3xl font-bold">${car.price}</span>
-              {car.originalPrice && (
-                <span className="text-lg text-muted-foreground line-through">
-                  ${car.originalPrice}
-                </span>
-              )}
-            </div>
+            <span className="text-3xl font-bold">{formatPrice(car.price)}</span>
           </div>
           <Button 
             onClick={handleChoose}

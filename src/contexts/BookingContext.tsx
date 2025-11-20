@@ -4,10 +4,10 @@ interface Car {
   id: string;
   name: string;
   description: string;
+  class: "Gold" | "Majestic" | "Elite";
   passengers: number;
   luggage: number;
   price: number;
-  originalPrice?: number;
   imageUrl: string;
 }
 
